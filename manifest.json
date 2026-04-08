@@ -1,0 +1,16 @@
+{
+  "name": "Z-Chat Futuristic",
+  "short_name": "Z-Chat",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#050508",
+  "description": "Futuristic cyberpunk chat experience with auth, messaging, profile, and settings.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%23050508'/%3E%3Cpath d='M46 46h100v22L83 124h63v22H46v-22l63-56H46z' fill='%237C3AED'/%3E%3Cpath d='M132 46h14v100h-14z' fill='%2306B6D4' opacity='.9'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

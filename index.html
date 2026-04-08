@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Z-Chat Futuristic App</title>
+    <meta name="description" content="Futuristic Z-Chat with cyberpunk glassmorphism UI, auth flows, messaging, profile, settings, and PWA support.">
+    <meta name="theme-color" content="#050508">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="./manifest.json">
+    <script>
+        (function () {
+            try {
+                var raw = localStorage.getItem("zchat-settings");
+                var parsed = raw ? JSON.parse(raw) : {};
+                var theme = parsed && parsed.theme ? parsed.theme : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+                document.documentElement.setAttribute("data-theme", theme);
+            } catch (_error) {
+                document.documentElement.setAttribute("data-theme", "dark");
+            }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    <link rel="stylesheet" href="./css/animations-advanced.css">
+    <link rel="stylesheet" href="./css/particles.css">
+    <link rel="stylesheet" href="./css/cursor.css">
+    <link rel="stylesheet" href="./css/transitions.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/splash.css">
+    <link rel="stylesheet" href="./css/login.css">
+    <link rel="stylesheet" href="./css/register.css">
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="stylesheet" href="./css/sidebar.css">
+    <link rel="stylesheet" href="./css/chat-list.css">
+    <link rel="stylesheet" href="./css/chat-window.css">
+    <link rel="stylesheet" href="./css/message-bubbles.css">
+    <link rel="stylesheet" href="./css/input-area.css">
+    <link rel="stylesheet" href="./css/emoji-picker.css">
+    <link rel="stylesheet" href="./css/voice-player.css">
+    <link rel="stylesheet" href="./css/chat.css">
+    <link rel="stylesheet" href="./css/profile.css">
+    <link rel="stylesheet" href="./css/profile-enhanced.css">
+    <link rel="stylesheet" href="./css/settings.css">
+    <link rel="stylesheet" href="./css/status.css">
+    <link rel="stylesheet" href="./css/onboarding.css">
+    <link rel="stylesheet" href="./css/notifications.css">
+    <link rel="stylesheet" href="./css/modals.css">
+    <link rel="stylesheet" href="./css/skeletons.css">
+    <link rel="stylesheet" href="./css/theme-dark.css">
+    <link rel="stylesheet" href="./css/theme-light.css">
+    <link rel="stylesheet" href="./css/theme-amoled.css">
+    <link rel="stylesheet" href="./css/theme-cyberpunk.css">
+    <link rel="stylesheet" href="./css/theme-aurora.css">
+    <link rel="stylesheet" href="./css/theme-galaxy.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+    <div class="app-background" aria-hidden="true">
+        <div class="mesh-orb orb-purple"></div>
+        <div class="mesh-orb orb-cyan"></div>
+        <div class="mesh-orb orb-pink"></div>
+        <div class="noise-overlay"></div>
+        <div class="scanlines"></div>
+        <div class="dot-grid"></div>
+    </div>
+
+    <div id="app" class="app-root"></div>
+    <div id="modal-root" class="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>

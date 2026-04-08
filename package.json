@@ -1,0 +1,14 @@
+{
+  "name": "z-chat-futuristic",
+  "version": "1.0.0",
+  "description": "Futuristic Z-Chat demo with vanilla frontend and Express/socket backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.8.1"
+  }
+}
